@@ -1,0 +1,24 @@
+{
+  "name": "playwright-e2e-api-suite",
+  "version": "1.0.0",
+  "description": "Production-grade TypeScript + Playwright E2E, Responsive Layout, and REST API Contract QA Automation Framework.",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "playwright test",
+    "test:e2e": "playwright test tests/e2e",
+    "test:api": "playwright test tests/api",
+    "test:fixture": "playwright test tests/e2e/checkout-and-form.spec.ts",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report",
+    "fixture:start": "node fixture-app/server.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "zod": "^3.24.4"
+  }
+}
