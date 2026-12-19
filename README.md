@@ -6,6 +6,8 @@
 
 A production-grade **TypeScript + Playwright** QA automation framework covering **Desktop & Mobile E2E**, **REST API contract validation with Zod**, **edge security headers**, and **network fault-injection & idempotency testing** against a deterministic local fixture app.
 
+**Live Playwright HTML Report:** [nemoroen.github.io/playwright-e2e-api-suite](https://nemoroen.github.io/playwright-e2e-api-suite/)
+
 ## What Is Tested
 
 - **Portfolio E2E & Responsive Layout (`tests/e2e/portfolio.spec.ts`)** — Tests [devid-derda.pages.dev](https://devid-derda.pages.dev/) on Desktop (`1440×900`) and Mobile (`390×844`): zero console/uncaught errors, zero failed first-party requests, zero horizontal overflow, navigation integrity, project showcase cards, and 4-locale (`EN / ET / RU / CS`) i18n switching.
@@ -60,7 +62,7 @@ Useful scripts:
 
 ## CI & Reports
 
-GitHub Actions runs automatically on every push to `main`, every pull request, and daily at `06:00 UTC`, uploading both the **Playwright HTML Report** and **JUnit XML** artifacts on every run.
+GitHub Actions runs automatically on every push to `main`, every pull request, and daily at `06:00 UTC`, uploading both the **Playwright HTML Report** and **JUnit XML** artifacts and publishing the latest interactive HTML report to [GitHub Pages](https://nemoroen.github.io/playwright-e2e-api-suite/).
 
 ## Author
 
