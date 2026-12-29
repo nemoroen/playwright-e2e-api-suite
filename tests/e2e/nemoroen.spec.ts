@@ -42,6 +42,7 @@ test.describe("Consumer Platform E2E & Responsive Suite (nemoroen.com)", () => {
   });
 
   test("supports category tab filtering and light/dark theme switching", async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" });
     const home = new NemoroenHomePage(page);
     await home.goto();
     await home.waitForFeedLoaded();
