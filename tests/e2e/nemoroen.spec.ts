@@ -47,7 +47,7 @@ test.describe("Consumer Platform E2E & Responsive Suite (nemoroen.com)", () => {
     await home.waitForFeedLoaded();
 
     await expect(home.categoryTabs).toHaveCount(5);
-    await home.selectCategoryTab("gaming");
+    await home.selectCategoryTab("cybersecurity");
     await home.selectCategoryTab("hardware");
     await home.selectCategoryTab("all");
 
