@@ -4,7 +4,7 @@ export const ArticleItemSchema = z.object({
   id: z.string().min(1),
   slug: z.string().min(1),
   title: z.string().min(1),
-  category: z.enum(["gaming", "cartoons", "hardware", "ai"]),
+  category: z.enum(["hardware", "ai", "cybersecurity", "space"]),
   summary: z.string().min(1),
   source_name: z.string().min(1).optional(),
   source_url: z.string().url().optional(),
