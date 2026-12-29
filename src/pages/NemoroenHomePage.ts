@@ -33,7 +33,7 @@ export class NemoroenHomePage {
     });
   }
 
-  async selectCategoryTab(filter: "all" | "gaming" | "cartoons" | "hardware" | "ai"): Promise<void> {
+  async selectCategoryTab(filter: "all" | "hardware" | "ai" | "cybersecurity" | "space"): Promise<void> {
     const tab = this.page.locator(`button[role="tab"][data-filter="${filter}"]`);
     await tab.click();
     await expect(tab).toHaveAttribute("aria-selected", "true");
