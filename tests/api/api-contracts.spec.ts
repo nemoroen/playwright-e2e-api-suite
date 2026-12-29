@@ -13,10 +13,10 @@ test.describe("REST API Contract, Security Headers & Negative Edge-Case Suite", 
     expect(response.headers()["cache-control"]).toContain("public");
     expect(response.headers()["access-control-allow-origin"]).toBe("*");
 
-    const gaming = await api.getNemoroenArticles({ category: "gaming", limit: 3 });
-    expect(gaming.data.items.length).toBeLessThanOrEqual(3);
-    for (const item of gaming.data.items) {
-      expect(item.category).toBe("gaming");
+    const cybersecurity = await api.getNemoroenArticles({ category: "cybersecurity", limit: 3 });
+    expect(cybersecurity.data.items.length).toBeLessThanOrEqual(3);
+    for (const item of cybersecurity.data.items) {
+      expect(item.category).toBe("cybersecurity");
     }
   });
 
